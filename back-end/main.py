@@ -1,5 +1,6 @@
 from flask import Flask, jsonify, request
 
+#inicializando o flask no arquivo app
 app = Flask(__name__)
 
 
